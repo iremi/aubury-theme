@@ -1,14 +1,20 @@
+{%- liquid
+  assign is_de = false
+  if request.locale.iso_code == 'de'
+    assign is_de = true
+  endif
+-%}
 <section class="aub aub-band aub-band--card aub-band--rule" id="faq">
   <div class="aub-wrap aub-wrap--narrow">
     <div class="aub-head">
-      <h2 class="aub-h2">Questions, answered honestly</h2>
+      <h2 class="aub-h2">{{ 'aub.faq.u01_html' | t }}</h2>
     </div>
 
     <div class="aub-faq">
       {%- for block in section.blocks -%}
         <details class="aub-faq__item" {{ block.shopify_attributes }}>
-          <summary>{{ block.settings.question }}</summary>
-          <div class="aub-faq__a">{{ block.settings.answer }}</div>
+          <summary>{% if is_de and block.settings.question_de != blank %}{{ block.settings.question_de }}{% else %}{{ block.settings.question }}{% endif %}</summary>
+          <div class="aub-faq__a">{% if is_de and block.settings.answer_de != blank %}{{ block.settings.answer_de }}{% else %}{{ block.settings.answer }}{% endif %}</div>
         </details>
       {%- endfor -%}
     </div>
@@ -25,7 +31,9 @@
       "name": "Question",
       "settings": [
         { "type": "text", "id": "question", "label": "Question", "default": "Question" },
-        { "type": "richtext", "id": "answer", "label": "Answer", "default": "<p>Answer</p>" }
+        { "type": "richtext", "id": "answer", "label": "Answer", "default": "<p>Answer</p>" },
+        { "type": "text", "id": "question_de", "label": "Question (German)" },
+        { "type": "richtext", "id": "answer_de", "label": "Answer (German)" }
       ]
     }
   ],

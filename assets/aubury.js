@@ -27,7 +27,8 @@
     var stars = source.querySelector('.aub-reviews__summary .aub-stars');
     if (stars) target.appendChild(stars.cloneNode(true));
     var label = document.createElement('span');
-    label.textContent = average.toFixed(1) + ' · ' + count + (count === 1 ? ' review' : ' reviews');
+    var de = (document.documentElement.lang || '').slice(0, 2) === 'de';
+    label.textContent = (de ? average.toFixed(1).replace('.', ',') : average.toFixed(1)) + ' · ' + count + (de ? (count === 1 ? ' Bewertung' : ' Bewertungen') : (count === 1 ? ' review' : ' reviews'));
     target.appendChild(label);
     target.hidden = false;
   }

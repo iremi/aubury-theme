@@ -48,105 +48,135 @@
           "type": "question",
           "settings": {
             "question": "Will my hair get greasy?",
-            "answer": "<p>No. Both steps are washed out: the serum after 3 to 5 minutes, the oil after at least 15 minutes or the next morning. With the oil, a little goes a long way. Start with a few drops along your part lines.</p>"
+            "answer": "<p>No. Both steps are washed out: the serum after 3 to 5 minutes, the oil after at least 15 minutes or the next morning. With the oil, a little goes a long way. Start with a few drops along your part lines.</p>",
+            "question_de": "Wird mein Haar fettig?",
+            "answer_de": "<p>Nein. Beide Schritte werden ausgewaschen: das Serum nach 3 bis 5 Minuten, das Öl nach mindestens 15 Minuten oder am nächsten Morgen. Beim Öl reicht wenig. Starte mit ein paar Tropfen entlang deiner Scheitel.</p>"
           }
         },
         "q2": {
           "type": "question",
           "settings": {
             "question": "What if I notice more hair falling out?",
-            "answer": "<p>Both steps have short contact times and are rinsed out. Test them on the inside of your arm before first use. If you notice irritation or unusual hair loss, stop using the products and talk to a dermatologist.</p>"
+            "answer": "<p>Both steps have short contact times and are rinsed out. Test them on the inside of your arm before first use. If you notice irritation or unusual hair loss, stop using the products and talk to a dermatologist.</p>",
+            "question_de": "Was, wenn mir mehr Haare ausfallen?",
+            "answer_de": "<p>Beide Schritte haben kurze Einwirkzeiten und werden ausgespült. Teste sie vor der ersten Anwendung an der Innenseite deines Arms. Wenn du Reizungen oder ungewöhnlichen Haarausfall bemerkst, setze die Produkte ab und sprich mit einer Hautärztin oder einem Hautarzt.</p>"
           }
         },
         "q3": {
           "type": "question",
           "settings": {
             "question": "How often do I use the routine?",
-            "answer": "<p>Serum once a week, on a dry scalp. Oil 2 to 3 times a week, on other days. A simple rhythm: peel on Sunday, oil on Tuesday and Friday.</p>"
+            "answer": "<p>Serum once a week, on a dry scalp. Oil 2 to 3 times a week, on other days. A simple rhythm: peel on Sunday, oil on Tuesday and Friday.</p>",
+            "question_de": "Wie oft wende ich die Routine an?",
+            "answer_de": "<p>Serum einmal pro Woche, auf trockener Kopfhaut. Öl 2- bis 3-mal pro Woche, an anderen Tagen. Ein einfacher Rhythmus: Peeling am Sonntag, Öl am Dienstag und Freitag.</p>"
           }
         },
         "q4": {
           "type": "question",
           "settings": {
             "question": "Is lactic acid safe for my scalp?",
-            "answer": "<p>The serum is a gentle, fragrance-free exfoliant. It stays on for 3 to 5 minutes and is then rinsed out thoroughly. Do a patch test on the inside of your arm first, and don't use it on irritated or broken skin.</p>"
+            "answer": "<p>The serum is a gentle, fragrance-free exfoliant. It stays on for 3 to 5 minutes and is then rinsed out thoroughly. Do a patch test on the inside of your arm first, and don't use it on irritated or broken skin.</p>",
+            "question_de": "Ist Milchsäure sicher für meine Kopfhaut?",
+            "answer_de": "<p>Das Serum ist ein sanftes, parfumfreies Peeling. Es wirkt 3 bis 5 Minuten ein und wird dann gründlich ausgespült. Mach zuerst einen Verträglichkeitstest an der Innenseite deines Arms und wende es nicht auf gereizter oder verletzter Haut an.</p>"
           }
         },
         "q5": {
           "type": "question",
           "settings": {
             "question": "When will I notice something?",
-            "answer": "<p>Your scalp should feel clean, fresh and light from the first use. Softer hair with more shine takes a few weeks. Fuller, stronger-looking hair is what regular use over 8 weeks and more is for. Results vary from person to person.</p>"
+            "answer": "<p>Your scalp should feel clean, fresh and light from the first use. Softer hair with more shine takes a few weeks. Fuller, stronger-looking hair is what regular use over 8 weeks and more is for. Results vary from person to person.</p>",
+            "question_de": "Wann merke ich etwas?",
+            "answer_de": "<p>Deine Kopfhaut sollte sich ab der ersten Anwendung sauber, frisch und leicht anfühlen. Weicheres Haar mit mehr Glanz braucht ein paar Wochen. Voller und kräftiger wirkendes Haar ist das Ziel regelmäßiger Anwendung über 8 Wochen und länger. Ergebnisse sind individuell verschieden.</p>"
           }
         },
         "q6": {
           "type": "question",
           "settings": {
             "question": "Why not just mix my own oil with rosemary?",
-            "answer": "<p>You can. What you won't get at home is the first step, a lactic-acid peel that removes buildup, or a certified, tested formula that stays stable in the bottle.</p>"
+            "answer": "<p>You can. What you won't get at home is the first step, a lactic-acid peel that removes buildup, or a certified, tested formula that stays stable in the bottle.</p>",
+            "question_de": "Warum mische ich mir nicht einfach selbst ein Öl mit Rosmarin?",
+            "answer_de": "<p>Kannst du. Was du zu Hause nicht bekommst, ist der erste Schritt – ein Milchsäure-Peeling, das Rückstände entfernt – oder eine zertifizierte, geprüfte Formel, die in der Flasche stabil bleibt.</p>"
           }
         },
         "q7": {
           "type": "question",
           "settings": {
             "question": "Why a liquid peel instead of a scrub with grains?",
-            "answer": "<p>A liquid reaches the scalp through the hair. You place it part by part with the dropper. There are no grains to crumble, scratch or get stuck in your hair.</p>"
+            "answer": "<p>A liquid reaches the scalp through the hair. You place it part by part with the dropper. There are no grains to crumble, scratch or get stuck in your hair.</p>",
+            "question_de": "Warum ein flüssiges Peeling statt eines Peelings mit Körnchen?",
+            "answer_de": "<p>Eine Flüssigkeit kommt durch das Haar hindurch an die Kopfhaut. Du trägst sie mit der Pipette Scheitel für Scheitel auf. Keine Körnchen, die krümeln, kratzen oder im Haar hängen bleiben.</p>"
           }
         },
         "q8": {
           "type": "question",
           "settings": {
             "question": "How long does one routine last?",
-            "answer": "<p>About 8 weeks when you use it as recommended. The 16-Week Routine contains two of each bottle.</p>"
+            "answer": "<p>About 8 weeks when you use it as recommended. The 16-Week Routine contains two of each bottle.</p>",
+            "question_de": "Wie lange reicht eine Routine?",
+            "answer_de": "<p>Etwa 8 Wochen, wenn du sie wie empfohlen anwendest. Die 16-Wochen-Routine enthält von jeder Flasche zwei.</p>"
           }
         },
         "q9": {
           "type": "question",
           "settings": {
             "question": "What does the oil smell like?",
-            "answer": "<p>Peppermint and rosemary on a sweet vanilla-sandalwood base. The oil contains fragrance. The serum is fragrance-free.</p>"
+            "answer": "<p>Peppermint and rosemary on a sweet vanilla-sandalwood base. The oil contains fragrance. The serum is fragrance-free.</p>",
+            "question_de": "Wie riecht das Öl?",
+            "answer_de": "<p>Nach Pfefferminze und Rosmarin auf einer süßen Basis aus Vanille und Sandelholz. Das Öl enthält Duftstoffe. Das Serum ist parfumfrei.</p>"
           }
         },
         "q10": {
           "type": "question",
           "settings": {
             "question": "Do I need to dilute the oil?",
-            "answer": "<p>No, it's ready-mixed: 7 organic oils with rosemary and peppermint. Use it straight from the bottle.</p>"
+            "answer": "<p>No, it's ready-mixed: 7 organic oils with rosemary and peppermint. Use it straight from the bottle.</p>",
+            "question_de": "Muss ich das Öl verdünnen?",
+            "answer_de": "<p>Nein, es ist fertig gemischt: 7 Bio-Öle mit Rosmarin und Pfefferminze. Direkt aus der Flasche anwenden.</p>"
           }
         },
         "q11": {
           "type": "question",
           "settings": {
             "question": "Does the oil contain nuts?",
-            "answer": "<p>Yes. The oil contains sweet almond oil. The serum is nut-free.</p>"
+            "answer": "<p>Yes. The oil contains sweet almond oil. The serum is nut-free.</p>",
+            "question_de": "Enthält das Öl Nüsse?",
+            "answer_de": "<p>Ja. Das Öl enthält Süßmandelöl. Das Serum ist nussfrei.</p>"
           }
         },
         "q12": {
           "type": "question",
           "settings": {
             "question": "Is it for men too?",
-            "answer": "<p>Yes. Both formulas work for any scalp. We simply wrote this page with women in mind.</p>"
+            "answer": "<p>Yes. Both formulas work for any scalp. We simply wrote this page with women in mind.</p>",
+            "question_de": "Ist das auch für Männer?",
+            "answer_de": "<p>Ja. Beide Formeln passen zu jeder Kopfhaut. Wir haben diese Seite nur mit Blick auf Frauen geschrieben.</p>"
           }
         },
         "q13": {
           "type": "question",
           "settings": {
             "question": "Can I order the products separately?",
-            "answer": "<p>Yes. Under the two routines in the order box you'll find \"Buy the steps separately\". Single products ship for a small fee; the routines ship free.</p>"
+            "answer": "<p>Yes. Under the two routines in the order box you'll find \"Buy the steps separately\". Single products ship for a small fee; the routines ship free.</p>",
+            "question_de": "Kann ich die Produkte einzeln bestellen?",
+            "answer_de": "<p>Ja. Unter den beiden Routinen in der Bestellbox findest du „Die Schritte einzeln kaufen“. Einzelprodukte werden gegen eine kleine Gebühr verschickt, die Routinen versandkostenfrei.</p>"
           }
         },
         "q14": {
           "type": "question",
           "settings": {
             "question": "How does the 8-Week Scalp Promise work?",
-            "answer": "<p>Use the routine for 8 weeks as recommended and take a photo of your part on day 1 and after 8 weeks, in the same light. If you're not happy, send us both photos with your order number and we refund the price of your first routine.</p>"
+            "answer": "<p>Use the routine for 8 weeks as recommended and take a photo of your part on day 1 and after 8 weeks, in the same light. If you're not happy, send us both photos with your order number and we refund the price of your first routine.</p>",
+            "question_de": "Wie funktioniert das 8-Wochen-Kopfhaut-Versprechen?",
+            "answer_de": "<p>Wende die Routine 8 Wochen lang wie empfohlen an und fotografiere deinen Scheitel am ersten Tag und nach 8 Wochen, im gleichen Licht. Wenn du nicht zufrieden bist, schick uns beide Fotos mit deiner Bestellnummer, und wir erstatten dir den Preis deiner ersten Routine.</p>"
           }
         },
         "q15": {
           "type": "question",
           "settings": {
             "question": "How long does shipping take, and where do you deliver?",
-            "answer": "<p>About 5 to 7 working days. We deliver within the European Union.</p>"
+            "answer": "<p>About 5 to 7 working days. We deliver within the European Union.</p>",
+            "question_de": "Wie lange dauert der Versand, und wohin liefert ihr?",
+            "answer_de": "<p>Etwa 5 bis 7 Werktage. Wir liefern innerhalb der Europäischen Union.</p>"
           }
         }
       },

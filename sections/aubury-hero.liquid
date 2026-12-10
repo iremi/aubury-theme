@@ -45,8 +45,9 @@
     assign double_saving = duo.price | times: 2 | minus: double.price
   endif
 
-  assign free_shipping_text = 'Free shipping'
-  assign single_shipping_text = single_shipping | money | prepend: 'plus ' | append: ' shipping'
+  assign free_shipping_text = 'aub.x.free_shipping' | t
+  assign single_shipping_money = single_shipping | money
+  assign single_shipping_text = 'aub.x.plus_shipping' | t: amount: single_shipping_money
 -%}
 
 <div class="aub aub-hero" id="buy">
@@ -60,24 +61,24 @@
             sizes="(min-width: 60rem) 50vw, 100vw"
             width="1600"
             height="2000"
-            alt="Two Aubury dropper bottles side by side: Scalp Exfoliating Serum and Scalp Oil"
+            alt="{{ 'aub.hero.u01_html' | t }}"
             fetchpriority="high"
           >
         </figure>
         <figure class="aub-gallery__slide aub-gallery__slide--contain">
-          <img src="{{ 'aubury-duo-boxes.jpg' | asset_img_url: '1400x' }}" width="2000" height="1333" loading="lazy" alt="Both products with their boxes">
+          <img src="{{ 'aubury-duo-boxes.jpg' | asset_img_url: '1400x' }}" width="2000" height="1333" loading="lazy" alt="{{ 'aub.hero.u02_html' | t }}">
         </figure>
         <figure class="aub-gallery__slide">
-          <img src="{{ 'aubury-texture-serum.jpg' | asset_img_url: '1200x' }}" width="1400" height="1856" loading="lazy" alt="Clear drops of the scalp serum">
+          <img src="{{ 'aubury-texture-serum.jpg' | asset_img_url: '1200x' }}" width="1400" height="1856" loading="lazy" alt="{{ 'aub.hero.u03_html' | t }}">
         </figure>
         <figure class="aub-gallery__slide">
-          <img src="{{ 'aubury-texture-oil.jpg' | asset_img_url: '1200x' }}" width="1400" height="1854" loading="lazy" alt="Golden drops of the scalp oil">
+          <img src="{{ 'aubury-texture-oil.jpg' | asset_img_url: '1200x' }}" width="1400" height="1854" loading="lazy" alt="{{ 'aub.hero.u04_html' | t }}">
         </figure>
         <figure class="aub-gallery__slide">
-          <img src="{{ 'aubury-application.jpg' | asset_img_url: '1200x' }}" width="1400" height="1856" loading="lazy" alt="A dropper applying serum to the scalp">
+          <img src="{{ 'aubury-application.jpg' | asset_img_url: '1200x' }}" width="1400" height="1856" loading="lazy" alt="{{ 'aub.hero.u05_html' | t }}">
         </figure>
         <figure class="aub-gallery__slide">
-          <img src="{{ 'aubury-rosemary.jpg' | asset_img_url: '1200x' }}" width="1400" height="1854" loading="lazy" alt="Fresh rosemary sprigs">
+          <img src="{{ 'aubury-rosemary.jpg' | asset_img_url: '1200x' }}" width="1400" height="1854" loading="lazy" alt="{{ 'aub.hero.u06_html' | t }}">
         </figure>
       </div>
       <div class="aub-gallery__thumbs">
@@ -92,21 +93,21 @@
 
     <div class="aub-buy">
       <div class="aub-buy__top">
-        <p class="aub-kicker">For women with fine, limp hair: the scalp routine in 2 steps</p>
-        <span class="aub-new">New</span>
+        <p class="aub-kicker">{{ 'aub.hero.u07_html' | t }}</p>
+        <span class="aub-new">{{ 'aub.hero.u08_html' | t }}</span>
       </div>
 
-      <h1 class="aub-h1">The Scalp Routine</h1>
+      <h1 class="aub-h1">{{ 'aub.hero.u09_html' | t }}</h1>
 
       <a class="aub-rating" href="#reviews" data-aub-rating hidden></a>
 
-      <p class="aub-lede">First clarify, then nourish: a liquid scalp peel and an organic scalp oil with rosemary and peppermint, for fuller-looking hair.</p>
+      <p class="aub-lede">{{ 'aub.hero.u10_html' | t }}</p>
 
       <ul class="aub-checks">
-        <li>Removes buildup and calms the scalp</li>
-        <li>For stronger, fuller-looking hair</li>
-        <li>Helps reduce breakage, with rosemary and peppermint</li>
-        <li>No greasy roots: you wash it out afterwards</li>
+        <li>{{ 'aub.hero.u11_html' | t }}</li>
+        <li>{{ 'aub.hero.u12_html' | t }}</li>
+        <li>{{ 'aub.hero.u13_html' | t }}</li>
+        <li>{{ 'aub.hero.u14_html' | t }}</li>
       </ul>
 
       <form
@@ -122,7 +123,7 @@
         <input type="hidden" name="return_to" value="{{ routes.root_url | append: '/checkout' | replace: '//', '/' }}">
 
         <fieldset class="aub-tiers">
-          <legend>Choose your routine</legend>
+          <legend>{{ 'aub.hero.u15_html' | t }}</legend>
 
           <label class="aub-tier">
             <input
@@ -130,22 +131,22 @@
               name="id"
               value="{{ duo.selected_or_first_available_variant.id }}"
               data-tier="duo"
-              data-name="The Scalp Routine"
+              data-name="{{ 'aub.x.name_duo' | t }}"
               data-price="{{ duo.price | money }}"
               data-ship="{{ free_shipping_text }}"
               {% if selected == 'duo' %}checked{% endif %}
               {% if duo.id == blank or duo.available == false %}disabled{% endif %}
             >
-            <span class="aub-tier__name">The Scalp Routine <span class="aub-tier__tag">Recommended to start</span></span>
+            <span class="aub-tier__name">{{ 'aub.hero.u16_html' | t }} <span class="aub-tier__tag">{{ 'aub.hero.u17_html' | t }}</span></span>
             <span class="aub-tier__price">
               {%- if duo.id != blank -%}
                 {{ duo.price | money }}
-                <span class="aub-tier__unit">{{ duo.price | times: 100.0 | divided_by: 60 | round | money }} / 100 ml</span>
+                <span class="aub-tier__unit">{{ duo.price | times: 100.0 | divided_by: 60 | round | money }} {{ 'aub.hero.u18_html' | t }}</span>
               {%- else -%}
-                Not set up
+                {{ 'aub.hero.u19_html' | t }}
               {%- endif -%}
             </span>
-            <span class="aub-tier__note">1 serum + 1 oil · about 8 weeks{% if duo.id != blank %} · {{ duo.price | divided_by: 56.0 | round | money }} a day{% endif %} · free shipping</span>
+            <span class="aub-tier__note">{{ 'aub.hero.u20_html' | t }}{% if duo.id != blank %} · {{ duo.price | divided_by: 56.0 | round | money }} {{ 'aub.hero.u21_html' | t }}{% endif %} {{ 'aub.hero.u22_html' | t }}</span>
           </label>
 
           <label class="aub-tier">
@@ -154,26 +155,26 @@
               name="id"
               value="{{ double.selected_or_first_available_variant.id }}"
               data-tier="double"
-              data-name="The 16-Week Routine"
+              data-name="{{ 'aub.x.name_double' | t }}"
               data-price="{{ double.price | money }}"
               data-ship="{{ free_shipping_text }}"
               {% if selected == 'double' %}checked{% endif %}
               {% if double.id == blank or double.available == false %}disabled{% endif %}
             >
-            <span class="aub-tier__name">The 16-Week Routine <span class="aub-tier__tag aub-tier__tag--quiet">Best value</span></span>
+            <span class="aub-tier__name">{{ 'aub.hero.u23_html' | t }} <span class="aub-tier__tag aub-tier__tag--quiet">{{ 'aub.hero.u24_html' | t }}</span></span>
             <span class="aub-tier__price">
               {%- if double.id != blank -%}
                 {{ double.price | money }}
-                <span class="aub-tier__unit">{{ double.price | times: 100.0 | divided_by: 120 | round | money }} / 100 ml</span>
+                <span class="aub-tier__unit">{{ double.price | times: 100.0 | divided_by: 120 | round | money }} {{ 'aub.hero.u25_html' | t }}</span>
               {%- else -%}
-                Not set up
+                {{ 'aub.hero.u26_html' | t }}
               {%- endif -%}
             </span>
-            <span class="aub-tier__note">2 serums + 2 oils · about 16 weeks{% if double.id != blank %} · {{ double.price | divided_by: 112.0 | round | money }} a day{% endif %} · free shipping</span>
+            <span class="aub-tier__note">{{ 'aub.hero.u27_html' | t }}{% if double.id != blank %} · {{ double.price | divided_by: 112.0 | round | money }} {{ 'aub.hero.u28_html' | t }}{% endif %} {{ 'aub.hero.u29_html' | t }}</span>
           </label>
 
           <details class="aub-singles" data-aub-singles {% if selected == 'serum' or selected == 'oil' %}open{% endif %}>
-            <summary>Buy the steps separately</summary>
+            <summary>{{ 'aub.hero.u30_html' | t }}</summary>
 
             <label class="aub-tier">
               <input
@@ -181,22 +182,22 @@
                 name="id"
                 value="{{ serum.selected_or_first_available_variant.id }}"
                 data-tier="serum"
-                data-name="Scalp Exfoliating Serum"
+                data-name="{{ 'aub.x.name_serum' | t }}"
                 data-price="{{ serum.price | money }}"
                 data-ship="{{ single_shipping_text }}"
                 {% if selected == 'serum' %}checked{% endif %}
                 {% if serum.id == blank or serum.available == false %}disabled{% endif %}
               >
-              <span class="aub-tier__name">Step 1: Scalp Exfoliating Serum</span>
+              <span class="aub-tier__name">{{ 'aub.hero.u31_html' | t }}</span>
               <span class="aub-tier__price">
                 {%- if serum.id != blank -%}
                   {{ serum.price | money }}
-                  <span class="aub-tier__unit">{{ serum.price | times: 100.0 | divided_by: 30 | round | money }} / 100 ml</span>
+                  <span class="aub-tier__unit">{{ serum.price | times: 100.0 | divided_by: 30 | round | money }} {{ 'aub.hero.u32_html' | t }}</span>
                 {%- else -%}
-                  Not set up
+                  {{ 'aub.hero.u33_html' | t }}
                 {%- endif -%}
               </span>
-              <span class="aub-tier__note">30 ml · {{ single_shipping_text }}</span>
+              <span class="aub-tier__note">{{ 'aub.hero.u34_html' | t }} {{ single_shipping_text }}</span>
             </label>
 
             <label class="aub-tier">
@@ -205,43 +206,43 @@
                 name="id"
                 value="{{ oil.selected_or_first_available_variant.id }}"
                 data-tier="oil"
-                data-name="Scalp Oil"
+                data-name="{{ 'aub.x.name_oil' | t }}"
                 data-price="{{ oil.price | money }}"
                 data-ship="{{ single_shipping_text }}"
                 {% if selected == 'oil' %}checked{% endif %}
                 {% if oil.id == blank or oil.available == false %}disabled{% endif %}
               >
-              <span class="aub-tier__name">Step 2: Scalp Oil with Rosemary &amp; Peppermint</span>
+              <span class="aub-tier__name">{{ 'aub.hero.u35_html' | t }}</span>
               <span class="aub-tier__price">
                 {%- if oil.id != blank -%}
                   {{ oil.price | money }}
-                  <span class="aub-tier__unit">{{ oil.price | times: 100.0 | divided_by: 30 | round | money }} / 100 ml</span>
+                  <span class="aub-tier__unit">{{ oil.price | times: 100.0 | divided_by: 30 | round | money }} {{ 'aub.hero.u36_html' | t }}</span>
                 {%- else -%}
-                  Not set up
+                  {{ 'aub.hero.u37_html' | t }}
                 {%- endif -%}
               </span>
-              <span class="aub-tier__note">30 ml · {{ single_shipping_text }}</span>
+              <span class="aub-tier__note">{{ 'aub.hero.u38_html' | t }} {{ single_shipping_text }}</span>
             </label>
           </details>
         </fieldset>
 
         {%- if duo_saving > 0 -%}
           <p class="aub-small" data-aub-saving="duo" style="margin-top: 0.9rem" {% unless selected == 'duo' %}hidden{% endunless %}>
-            {{ duo_saving | money }} less than buying both steps separately, shipping included.
+            {{ duo_saving | money }} {{ 'aub.hero.u39_html' | t }}
           </p>
         {%- endif -%}
         {%- if double_saving > 0 -%}
           <p class="aub-small" data-aub-saving="double" style="margin-top: 0.9rem" {% unless selected == 'double' %}hidden{% endunless %}>
-            {{ double_saving | money }} less than two single routines.
+            {{ double_saving | money }} {{ 'aub.hero.u40_html' | t }}
           </p>
         {%- endif -%}
 
         <p class="aub-error" data-aub-error hidden style="margin-top: 0.9rem">
-          That didn't go through. Check your connection and try again, or write to us at {{ section.settings.email }}.
+          {{ 'aub.hero.u41_html' | t }} {{ section.settings.email }}.
         </p>
 
         <button type="submit" class="aub-btn" data-aub-submit style="margin-top: 1.1rem">
-          <span>Continue to checkout</span>
+          <span>{{ 'aub.hero.u42_html' | t }}</span>
           <span class="aub-btn__price" data-aub-price>
             {%- case selected -%}
               {%- when 'double' -%}{{ double.price | money }}
@@ -255,14 +256,14 @@
 
       <ul class="aub-buy__meta">
         <li>
-          <span data-aub-ship>{% if selected == 'serum' or selected == 'oil' %}{{ single_shipping_text }}{% else %}{{ free_shipping_text }}{% endif %}</span>. With you in about 5 to 7 working days.
+          <span data-aub-ship>{% if selected == 'serum' or selected == 'oil' %}{{ single_shipping_text }}{% else %}{{ free_shipping_text }}{% endif %}</span>{{ 'aub.hero.u43_html' | t }}
         </li>
-        <li>Prices include VAT.</li>
-        <li><a href="#promise">8-Week Scalp Promise</a>: not happy after 8 weeks, get your money back.</li>
+        <li>{{ 'aub.hero.u44_html' | t }}</li>
+        <li><a href="#promise">{{ 'aub.hero.u45_html' | t }}</a>{{ 'aub.hero.u46_html' | t }}</li>
       </ul>
 
       {%- if shop.enabled_payment_types.size > 0 -%}
-        <div class="aub-pay" aria-label="Accepted payment methods">
+        <div class="aub-pay" aria-label="{{ 'aub.hero.u47_html' | t }}">
           {%- for type in shop.enabled_payment_types -%}
             {{ type | payment_type_svg_tag }}
           {%- endfor -%}
@@ -274,11 +275,11 @@
 
 <div class="aub-sticky" data-aub-sticky data-visible="false">
   <div class="aub-sticky__text">
-    <span class="aub-sticky__name" data-aub-name>The Scalp Routine</span>
+    <span class="aub-sticky__name" data-aub-name>{{ 'aub.hero.u48_html' | t }}</span>
     <span data-aub-ship>{{ free_shipping_text }}</span>
   </div>
   <button type="button" class="aub-btn" data-aub-sticky-submit>
-    <span>Checkout</span>
+    <span>{{ 'aub.hero.u49_html' | t }}</span>
     <span class="aub-btn__price" data-aub-price>{{ duo.price | money }}</span>
   </button>
 </div>

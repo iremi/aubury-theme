@@ -1,12 +1,12 @@
 <div class="aub aub-trust">
   <div class="aub-wrap">
     <ul>
-      <li>Certified natural cosmetics (COSMOS)</li>
-      <li>Made in the EU (ISO 22716)</li>
-      <li>Fragrance-free peeling serum</li>
-      <li>8-Week Scalp Promise</li>
+      <li>{{ 'aub.trust.u01_html' | t }}</li>
+      <li>{{ 'aub.trust.u02_html' | t }}</li>
+      <li>{{ 'aub.trust.u03_html' | t }}</li>
+      <li>{{ 'aub.trust.u04_html' | t }}</li>
       {%- if shop.enabled_payment_types contains 'klarna' -%}
-        <li>Pay later with Klarna</li>
+        <li>{{ 'aub.trust.u05_html' | t }}</li>
       {%- endif -%}
     </ul>
   </div>

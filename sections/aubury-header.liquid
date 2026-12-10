@@ -1,10 +1,10 @@
 <header class="aub-header">
   <div class="aub-header__inner">
-    <a class="aub-header__logo" href="{{ routes.root_url }}" aria-label="Aubury, home">AUBURY</a>
-    <nav class="aub-header__links" aria-label="Main">
-      <a href="{{ routes.root_url }}#routine">How it works</a>
-      <a href="{{ routes.root_url }}#faq">Questions</a>
-      <a href="{{ routes.cart_url }}">Cart{% if cart.item_count > 0 %} ({{ cart.item_count }}){% endif %}</a>
+    <a class="aub-header__logo" href="{{ routes.root_url }}" aria-label="{{ 'aub.header.u01_html' | t }}">{{ 'aub.header.u02_html' | t }}</a>
+    <nav class="aub-header__links" aria-label="{{ 'aub.header.u03_html' | t }}">
+      <a href="{{ routes.root_url }}#routine">{{ 'aub.header.u04_html' | t }}</a>
+      <a href="{{ routes.root_url }}#faq">{{ 'aub.header.u05_html' | t }}</a>
+      <a href="{{ routes.cart_url }}">{{ 'aub.header.u06_html' | t }}{% if cart.item_count > 0 %} ({{ cart.item_count }}){% endif %}</a>
     </nav>
   </div>
 </header>

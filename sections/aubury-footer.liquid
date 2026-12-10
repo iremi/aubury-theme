@@ -1,22 +1,22 @@
 <div class="aub-footer">
   <div class="aub-footer__grid">
     <div>
-      <p class="aub-footer__logo">AUBURY</p>
-      <p style="margin-top: 0.75rem; max-width: 24rem">A two-step scalp routine. First clarify, then nourish.</p>
-      <p class="aub-footer__fine" style="margin-top: 1.25rem">Cosmetic product. Individual results vary.<br>&copy; {{ 'now' | date: '%Y' }} Aubury</p>
+      <p class="aub-footer__logo">{{ 'aub.footer.u01_html' | t }}</p>
+      <p style="margin-top: 0.75rem; max-width: 24rem">{{ 'aub.footer.u02_html' | t }}</p>
+      <p class="aub-footer__fine" style="margin-top: 1.25rem">{{ 'aub.footer.u03_html' | t }} {{ 'now' | date: '%Y' }} {{ 'aub.footer.u04_html' | t }}</p>
     </div>
     <div>
-      <p class="aub-footer__head">Help</p>
+      <p class="aub-footer__head">{{ 'aub.footer.u05_html' | t }}</p>
       <ul>
-        <li><a href="{{ routes.root_url }}#routine">How the routine works</a></li>
-        <li><a href="{{ routes.root_url }}#promise">8-Week Scalp Promise</a></li>
-        <li><a href="{{ routes.root_url }}#faq">Questions</a></li>
+        <li><a href="{{ routes.root_url }}#routine">{{ 'aub.footer.u06_html' | t }}</a></li>
+        <li><a href="{{ routes.root_url }}#promise">{{ 'aub.footer.u07_html' | t }}</a></li>
+        <li><a href="{{ routes.root_url }}#faq">{{ 'aub.footer.u08_html' | t }}</a></li>
         <li><a href="mailto:{{ section.settings.email }}">{{ section.settings.email }}</a></li>
       </ul>
     </div>
     {%- if shop.policies.size > 0 -%}
       <div>
-        <p class="aub-footer__head">Legal</p>
+        <p class="aub-footer__head">{{ 'aub.footer.u09_html' | t }}</p>
         <ul>
           {%- for policy in shop.policies -%}
             <li><a href="{{ policy.url }}">{{ policy.title }}</a></li>

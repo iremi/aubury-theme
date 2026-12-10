@@ -31,17 +31,17 @@
 -%}
 
 {%- if request.design_mode and section.settings.show and section.settings.show_test and test_count > 0 -%}
-  <div class="aub aub-test-banner">{{ test_count }} test {% if test_count == 1 %}review is{% else %}reviews are{% endif %} showing. Untick "Show test reviews" in this section before launch. (Only visible in the theme editor.)</div>
+  <div class="aub aub-test-banner">{{ test_count }} {{ 'aub.reviews.u01_html' | t }} {% if test_count == 1 %}{{ 'aub.reviews.u02_html' | t }}{% else %}{{ 'aub.reviews.u03_html' | t }}{% endif %} {{ 'aub.reviews.u04_html' | t }}</div>
 {%- endif -%}
 
 {%- if section.settings.show and count > 0 -%}
   <section class="aub aub-band" id="reviews" data-aub-reviews data-average="{{ average }}" data-count="{{ count }}">
     <div class="aub-wrap">
       <div class="aub-head aub-reviews__head">
-        <h2 class="aub-h2">{{ section.settings.heading }}</h2>
+        <h2 class="aub-h2">{% if request.locale.iso_code == 'de' and section.settings.heading_de != blank %}{{ section.settings.heading_de }}{% else %}{{ section.settings.heading }}{% endif %}</h2>
         <p class="aub-reviews__summary">
           {%- render 'aubury-stars', rating: average -%}
-          <span>{{ average }} out of 5 · {{ count }} {% if count == 1 %}review{% else %}reviews{% endif %}</span>
+          <span>{{ average }} {{ 'aub.reviews.u05_html' | t }} {{ count }} {% if count == 1 %}{{ 'aub.reviews.u06_html' | t }}{% else %}{{ 'aub.reviews.u07_html' | t }}{% endif %}</span>
         </p>
       </div>
 
@@ -63,7 +63,7 @@
         {%- endfor -%}
       </div>
       {%- if count > 6 -%}
-        <button type="button" class="aub-btn aub-btn--ghost aub-reviews__more" data-aub-review-more hidden>Show all {{ count }} reviews</button>
+        <button type="button" class="aub-btn aub-btn--ghost aub-reviews__more" data-aub-review-more hidden>{{ 'aub.reviews.u08_html' | t }} {{ count }} {{ 'aub.reviews.u09_html' | t }}</button>
       {%- endif -%}
     </div>
   </section>
@@ -72,9 +72,9 @@
     <div class="aub-wrap">
       <p class="aub-note">
         {%- if section.settings.show -%}
-          Reviews section: add a review with "Add review" in the sidebar. It stays hidden on the store until it has at least one.
+          {{ 'aub.reviews.u10_html' | t }}
         {%- else -%}
-          Reviews section: hidden. Turn on "Show reviews" in the sidebar to display it.
+          {{ 'aub.reviews.u11_html' | t }}
         {%- endif -%}
       </p>
     </div>
@@ -105,6 +105,12 @@
       "id": "heading",
       "label": "Heading",
       "default": "What customers say"
+    },
+    {
+      "type": "text",
+      "id": "heading_de",
+      "label": "Heading (German)",
+      "default": "Das sagen unsere Kundinnen"
     }
   ],
   "blocks": [
