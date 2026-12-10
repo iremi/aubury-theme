@@ -5,7 +5,7 @@
       <p>{{ 'aub.founder.u02_html' | t }}</p>
       <p>{{ 'aub.founder.u03_html' | t }}</p>
       <p>{{ 'aub.founder.u04_html' | t }}</p>
-      <p class="aub-founder__sign">{{ section.settings.signature }}</p>
+      <p class="aub-founder__sign">{% if request.locale.iso_code == 'de' and section.settings.signature_de != blank %}{{ section.settings.signature_de }}{% else %}{{ section.settings.signature }}{% endif %}</p>
       <dl class="aub-facts" style="margin-top: 1.5rem">
         <div><dt>{{ 'aub.founder.u05_html' | t }}</dt><dd>{{ 'aub.founder.u06_html' | t }}</dd></div>
         <div><dt>{{ 'aub.founder.u07_html' | t }}</dt><dd>{{ 'aub.founder.u08_html' | t }}</dd></div>
@@ -25,6 +25,12 @@
       "id": "signature",
       "label": "Signature",
       "default": "Urban, founder of Aubury"
+    },
+    {
+      "type": "text",
+      "id": "signature_de",
+      "label": "Signature (German)",
+      "default": "Urban, Gründer von Aubury"
     },
     {
       "type": "text",
