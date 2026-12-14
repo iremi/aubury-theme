@@ -48,9 +48,9 @@
           "type": "question",
           "settings": {
             "question": "Will my hair get greasy?",
-            "answer": "<p>No. Both steps are washed out: the serum after 3 to 5 minutes, the oil after at least 15 minutes or the next morning. With the oil, a little goes a long way. Start with a few drops along your part lines.</p>",
-            "question_de": "Wird mein Haar fettig?",
-            "answer_de": "<p>Nein. Beide Schritte werden ausgewaschen: das Serum nach 3 bis 5 Minuten, das Öl nach mindestens 15 Minuten oder am nächsten Morgen. Beim Öl reicht wenig. Starte mit ein paar Tropfen entlang deiner Scheitel.</p>"
+            "answer": "<p>No. Both steps are washed out: you rinse the serum after 3 to 5 minutes and wash out the oil after at least 15 minutes or the next morning. With the oil, less is more. Start with a few drops along your part lines until you know how much your hair needs.</p>",
+            "question_de": "Wird mein Haar davon fettig?",
+            "answer_de": "<p>Nein. Beide Schritte werden ausgewaschen: Das Serum spülst du nach 3 bis 5 Minuten aus, das Öl wäschst du nach mindestens 15 Minuten oder am nächsten Morgen aus. Beim Öl gilt: Weniger ist mehr. Starte mit ein paar Tropfen entlang deiner Scheitel, bis du merkst, wie viel dein Haar braucht.</p>"
           }
         },
         "q2": {
@@ -75,36 +75,36 @@
           "type": "question",
           "settings": {
             "question": "Is lactic acid safe for my scalp?",
-            "answer": "<p>The serum is a gentle, fragrance-free exfoliant. It stays on for 3 to 5 minutes and is then rinsed out thoroughly. Do a patch test on the inside of your arm first, and don't use it on irritated or broken skin.</p>",
-            "question_de": "Ist Milchsäure sicher für meine Kopfhaut?",
-            "answer_de": "<p>Das Serum ist ein sanftes, parfumfreies Peeling. Es wirkt 3 bis 5 Minuten ein und wird dann gründlich ausgespült. Mach zuerst einen Verträglichkeitstest an der Innenseite deines Arms und wende es nicht auf gereizter oder verletzter Haut an.</p>"
+            "answer": "<p>The serum is a mild, fragrance-free exfoliant that stays on for 3 to 5 minutes and is then rinsed out thoroughly. Do a patch test on the inside of your arm first, and don't use it on irritated or broken skin.</p>",
+            "question_de": "Ist Milchsäure für meine Kopfhaut verträglich?",
+            "answer_de": "<p>Das Serum ist ein mildes, parfumfreies Peeling, das 3 bis 5 Minuten einwirkt und dann gründlich ausgespült wird. Mach zuerst einen Verträglichkeitstest an der Innenseite deines Arms und wende es nicht auf gereizter oder verletzter Haut an.</p>"
           }
         },
         "q5": {
           "type": "question",
           "settings": {
             "question": "When will I notice something?",
-            "answer": "<p>Your scalp should feel clean, fresh and light from the first use. Softer hair with more shine takes a few weeks. Fuller, stronger-looking hair is what regular use over 8 weeks and more is for. Results vary from person to person.</p>",
+            "answer": "<p>Your scalp should feel refreshed and calmer from the first wash. More shine takes a few weeks. Fuller, stronger-looking hair is what regular use over 8 weeks and more is for. Results vary from person to person.</p>",
             "question_de": "Wann merke ich etwas?",
-            "answer_de": "<p>Deine Kopfhaut sollte sich ab der ersten Anwendung sauber, frisch und leicht anfühlen. Weicheres Haar mit mehr Glanz braucht ein paar Wochen. Voller und kräftiger wirkendes Haar ist das Ziel regelmäßiger Anwendung über 8 Wochen und länger. Ergebnisse sind individuell verschieden.</p>"
+            "answer_de": "<p>Deine Kopfhaut sollte sich ab der ersten Wäsche erfrischt und ruhiger anfühlen. Mehr Glanz braucht ein paar Wochen. Voller und kräftiger wirkendes Haar ist das Ziel regelmäßiger Anwendung über 8 Wochen und länger. Ergebnisse sind individuell verschieden.</p>"
           }
         },
         "q6": {
           "type": "question",
           "settings": {
-            "question": "Why not just mix my own oil with rosemary?",
-            "answer": "<p>You can. What you won't get at home is the first step, a lactic-acid peel that removes buildup, or a certified, tested formula that stays stable in the bottle.</p>",
+            "question": "Why not just mix my own oil with rosemary at home?",
+            "answer": "<p>You could buy carrier oils and essential oils separately, but getting a blend that's balanced and stays stable in the bottle takes trial and error. And you'd still be missing step one, the lactic-acid peel that removes buildup, and the certified, tested formulas.</p>",
             "question_de": "Warum mische ich mir nicht einfach selbst ein Öl mit Rosmarin?",
-            "answer_de": "<p>Kannst du. Was du zu Hause nicht bekommst, ist der erste Schritt – ein Milchsäure-Peeling, das Rückstände entfernt – oder eine zertifizierte, geprüfte Formel, die in der Flasche stabil bleibt.</p>"
+            "answer_de": "<p>Du kannst Trägeröle und ätherische Öle natürlich einzeln kaufen. Eine ausgewogene Mischung, die in der Flasche stabil bleibt, braucht aber einiges Ausprobieren. Und dir fehlt dann immer noch Schritt eins, das Milchsäure-Peeling gegen Rückstände, sowie zertifizierte, geprüfte Formeln.</p>"
           }
         },
         "q7": {
           "type": "question",
           "settings": {
             "question": "Why a liquid peel instead of a scrub with grains?",
-            "answer": "<p>A liquid reaches the scalp through the hair. You place it part by part with the dropper. There are no grains to crumble, scratch or get stuck in your hair.</p>",
+            "answer": "<p>A thin liquid gets through your hair to the scalp when you place it along your part lines with the dropper. No grains left in your lengths, nothing scratching your scalp.</p>",
             "question_de": "Warum ein flüssiges Peeling statt eines Peelings mit Körnchen?",
-            "answer_de": "<p>Eine Flüssigkeit kommt durch das Haar hindurch an die Kopfhaut. Du trägst sie mit der Pipette Scheitel für Scheitel auf. Keine Körnchen, die krümeln, kratzen oder im Haar hängen bleiben.</p>"
+            "answer_de": "<p>Eine dünne Flüssigkeit kommt durch das Haar bis an die Kopfhaut, wenn du sie mit der Pipette entlang deiner Scheitel aufträgst. Keine Körnchen, die in den Längen hängen bleiben oder auf der Kopfhaut kratzen.</p>"
           }
         },
         "q8": {
@@ -148,7 +148,7 @@
           "settings": {
             "question": "Is it for men too?",
             "answer": "<p>Yes. Both formulas work for any scalp. We simply wrote this page with women in mind.</p>",
-            "question_de": "Ist das auch für Männer?",
+            "question_de": "Ist die Routine auch für Männer?",
             "answer_de": "<p>Ja. Beide Formeln passen zu jeder Kopfhaut. Wir haben diese Seite nur mit Blick auf Frauen geschrieben.</p>"
           }
         },
@@ -156,9 +156,9 @@
           "type": "question",
           "settings": {
             "question": "Can I order the products separately?",
-            "answer": "<p>Yes. Under the two routines in the order box you'll find \"Buy the steps separately\". Single products ship for a small fee; the routines ship free.</p>",
+            "answer": "<p>Yes. Open \"Buy the steps separately\" under the two routines in the order box. Single bottles ship for €4.90; both routines ship free.</p>",
             "question_de": "Kann ich die Produkte einzeln bestellen?",
-            "answer_de": "<p>Ja. Unter den beiden Routinen in der Bestellbox findest du „Die Schritte einzeln kaufen“. Einzelprodukte werden gegen eine kleine Gebühr verschickt, die Routinen versandkostenfrei.</p>"
+            "answer_de": "<p>Ja. Unter den beiden Routinen in der Bestellbox findest du „Die Schritte einzeln kaufen“. Einzelne Flaschen kosten 4,90 € Versand, beide Routinen liefern wir versandkostenfrei.</p>"
           }
         },
         "q14": {
@@ -174,7 +174,7 @@
           "type": "question",
           "settings": {
             "question": "How long does shipping take, and where do you deliver?",
-            "answer": "<p>About 5 to 7 working days. We deliver within the European Union.</p>",
+            "answer": "<p>About 5 to 7 working days. We deliver across the European Union.</p>",
             "question_de": "Wie lange dauert der Versand, und wohin liefert ihr?",
             "answer_de": "<p>Etwa 5 bis 7 Werktage. Wir liefern innerhalb der Europäischen Union.</p>"
           }
