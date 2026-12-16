@@ -206,7 +206,7 @@
       "type": "aubury-reviews",
       "settings": {
         "show": true,
-        "show_test": true,
+        "show_test": false,
         "heading": "What customers say",
         "heading_de": "Das sagen unsere Kundinnen"
       },
