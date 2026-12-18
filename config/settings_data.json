@@ -9,8 +9,8 @@
  */
 {
   "current": {
-    "logo_height": 36,
-    "logo_height_mobile": 28,
+    "logo_height": 30,
+    "logo_height_mobile": 24,
     "type_body_font": "inter_n4",
     "type_subheading_font": "inter_n5",
     "type_heading_font": "inter_n7",
@@ -82,7 +82,8 @@
       "color1": "#333333",
       "color2": "#EEF1EA",
       "color3": "#DFDFDF"
-    }
+    },
+    "logo": "shopify://shop_images/aubury_logo_green.png"
   },
   "presets": {
     "Default": {
