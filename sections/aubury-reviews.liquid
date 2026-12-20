@@ -48,15 +48,27 @@
       <div class="aub-reviews" data-aub-review-list>
         {%- for block in section.blocks -%}
           {%- if block.settings.test and section.settings.show_test == false -%}{%- continue -%}{%- endif -%}
+          {%- liquid
+            assign r_title = block.settings.title
+            assign r_body = block.settings.body
+            assign r_detail = block.settings.detail
+            if request.locale.iso_code == 'de'
+              if block.settings.body_de != blank
+                assign r_title = block.settings.title_de
+                assign r_body = block.settings.body_de
+                assign r_detail = block.settings.detail_de
+              endif
+            endif
+          -%}
           <article class="aub-review" {{ block.shopify_attributes }}>
             {%- render 'aubury-stars', rating: block.settings.rating -%}
-            {%- if block.settings.title != blank -%}
-              <h3 class="aub-review__title">{{ block.settings.title }}</h3>
+            {%- if r_title != blank -%}
+              <h3 class="aub-review__title">{{ r_title }}</h3>
             {%- endif -%}
-            <div class="aub-review__body">{{ block.settings.body | newline_to_br }}</div>
+            <div class="aub-review__body">{{ r_body | newline_to_br }}</div>
             <p class="aub-review__who">
               <span class="aub-review__name">{{ block.settings.name }}</span>
-              {%- if block.settings.detail != blank %}, {{ block.settings.detail }}{% endif -%}
+              {%- if r_detail != blank %}, {{ r_detail }}{% endif -%}
               {%- if block.settings.date != blank %}<span class="aub-review__date">{{ block.settings.date }}</span>{% endif -%}
             </p>
           </article>
@@ -123,6 +135,9 @@
         { "type": "range", "id": "rating", "label": "Stars", "min": 1, "max": 5, "step": 1, "default": 5 },
         { "type": "text", "id": "title", "label": "Title (optional)" },
         { "type": "textarea", "id": "body", "label": "Review text", "default": "Review text" },
+        { "type": "text", "id": "detail_de", "label": "Detail (German, optional)" },
+        { "type": "text", "id": "title_de", "label": "Title (German, optional)" },
+        { "type": "textarea", "id": "body_de", "label": "Review text (German)", "info": "Shown on the German page. If empty, the English review is shown." },
         { "type": "text", "id": "date", "label": "Date (optional)", "info": "For example: October 2026" },
         { "type": "checkbox", "id": "test", "label": "Test review", "info": "Hidden when 'Show test reviews' is off.", "default": true }
       ]
