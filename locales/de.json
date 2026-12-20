@@ -68,7 +68,7 @@
       "u04_html": "Aubury",
       "u05_html": "Hilfe",
       "u06_html": "So funktioniert die Routine",
-      "u07_html": "Dein 8-Wochen-Check",
+      "u07_html": "Was dich erwartet",
       "u08_html": "Fragen",
       "u09_html": "Rechtliches"
     },
@@ -175,7 +175,7 @@
       "u28_html": "Helianthus Annuus (Sunflower) Seed Oil*, Decyl Cocoate, Ricinus Communis (Castor) Seed Oil*, Prunus Amygdalus Dulcis (Sweet Almond) Oil*, Argania Spinosa (Argan) Kernel Oil*, Parfum/Fragrance, Cannabis Sativa (Hemp) Seed Oil*, Olea Europaea (Olive) Fruit Oil*, Persea Gratissima (Avocado) Oil*, Mentha Piperita (Peppermint) Oil*, Rosmarinus Officinalis (Rosemary) Leaf Oil*, Urtica Dioica (Nettle) Leaf Extract*, Menthol**, Limonene**, Camphor**, Pinene**, Citrus Aurantium Bergamia Peel Oil, Linalool**, Beta-Caryophyllene**, Vanillin, Linalyl Acetate**, Eugenia Caryophyllus Oil, Eugenol**, Citrus Aurantium Peel Oil, Citrus Limon Peel Oil, Pogostemon Cablin Oil, Santalol**, Coumarin, Carvone**.<br>* aus kontrolliert biologischem Anbau. ** unter Verwendung biologischer Zutaten hergestellt."
     },
     "milestones": {
-      "u01_html": "So sehen 8 Wochen aus",
+      "u01_html": "Was dich in 8 Wochen erwartet",
       "u02_html": "Am dritten Tag sieht dein Haar noch nicht anders aus.<br class=\"aub-br\"> So ist ein realistischer Verlauf, wenn du beim wöchentlichen Rhythmus bleibst.",
       "u03_html": "Ab der ersten Wäsche",
       "u04_html": "Deine Kopfhaut fühlt sich erfrischt und ruhiger an.",
@@ -183,7 +183,8 @@
       "u06_html": "Dein Haar hat mehr Glanz und fühlt sich widerstandsfähiger an.",
       "u07_html": "Bei regelmäßiger Anwendung über 8 Wochen und länger",
       "u08_html": "Voller und kräftiger wirkendes Haar, gesünder wirkend ab dem Ansatz.",
-      "u09_html": "Ergebnisse können individuell variieren. Kosmetisches Mittel."
+      "u09_html": "Ergebnisse können individuell variieren. Kosmetisches Mittel.",
+      "u10_html": "<strong>Tipp:</strong> Fotografiere deinen Scheitel am ersten Tag und in Woche 8, im gleichen Licht. So kannst du am einfachsten vergleichen."
     },
     "promise": {
       "u01_html": "Dein 8-Wochen-Check",

@@ -77,7 +77,7 @@
       "u04_html": "Aubury",
       "u05_html": "Help",
       "u06_html": "How the routine works",
-      "u07_html": "Your 8-week check",
+      "u07_html": "What to expect",
       "u08_html": "Questions",
       "u09_html": "Legal"
     },
@@ -184,7 +184,7 @@
       "u28_html": "Helianthus Annuus (Sunflower) Seed Oil*, Decyl Cocoate, Ricinus Communis (Castor) Seed Oil*, Prunus Amygdalus Dulcis (Sweet Almond) Oil*, Argania Spinosa (Argan) Kernel Oil*, Parfum/Fragrance, Cannabis Sativa (Hemp) Seed Oil*, Olea Europaea (Olive) Fruit Oil*, Persea Gratissima (Avocado) Oil*, Mentha Piperita (Peppermint) Oil*, Rosmarinus Officinalis (Rosemary) Leaf Oil*, Urtica Dioica (Nettle) Leaf Extract*, Menthol**, Limonene**, Camphor**, Pinene**, Citrus Aurantium Bergamia Peel Oil, Linalool**, Beta-Caryophyllene**, Vanillin, Linalyl Acetate**, Eugenia Caryophyllus Oil, Eugenol**, Citrus Aurantium Peel Oil, Citrus Limon Peel Oil, Pogostemon Cablin Oil, Santalol**, Coumarin, Carvone**.<br>* from organic farming. ** made using organic ingredients."
     },
     "milestones": {
-      "u01_html": "What 8 weeks look like",
+      "u01_html": "What to expect over 8 weeks",
       "u02_html": "You won't wake up with different hair on day three.<br class=\"aub-br\"> This is a realistic pace if you keep to the weekly rhythm.",
       "u03_html": "From the first wash",
       "u04_html": "Your scalp feels refreshed and calmer.",
@@ -192,7 +192,8 @@
       "u06_html": "Your hair has more shine and feels more resilient.",
       "u07_html": "With regular use over 8 weeks and more",
       "u08_html": "Fuller, stronger-looking hair, healthier-looking from the root.",
-      "u09_html": "Individual results vary. Cosmetic product."
+      "u09_html": "Individual results vary. Cosmetic product.",
+      "u10_html": "<strong>Tip:</strong> take a photo of your part on day 1 and again in week 8, in the same light. That's the easiest way to compare."
     },
     "promise": {
       "u01_html": "Your 8-week check",

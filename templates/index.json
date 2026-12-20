@@ -32,10 +32,6 @@
       "type": "aubury-fit",
       "settings": {}
     },
-    "promise": {
-      "type": "aubury-promise",
-      "settings": {}
-    },
     "founder": {
       "type": "aubury-founder",
       "settings": {}
@@ -499,7 +495,6 @@
     "reviews",
     "ingredients",
     "fit",
-    "promise",
     "founder",
     "faq",
     "close"
