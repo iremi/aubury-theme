@@ -50,7 +50,7 @@
             "question": "Will my hair get greasy?",
             "answer": "<p>No. Both steps are washed out: you rinse the serum after 3 to 5 minutes and wash out the oil after at least 15 minutes or the next morning. With the oil, less is more. Start with a few drops along your part lines until you know how much your hair needs.</p>",
             "question_de": "Wird mein Haar davon fettig?",
-            "answer_de": "<p>Nein. Beide Schritte werden ausgewaschen: Das Serum spülst du nach 3 bis 5 Minuten aus, das Öl wäschst du nach mindestens 15 Minuten oder am nächsten Morgen aus. Beim Öl gilt: Weniger ist mehr. Starte mit ein paar Tropfen entlang deiner Scheitel, bis du merkst, wie viel dein Haar braucht.</p>"
+            "answer_de": "<p>Nein. Beide Schritte werden ausgewaschen: Das Serum spülst du nach 3 bis 5 Minuten aus, das Öl wäschst du nach mindestens 15 Minuten oder am nächsten Morgen aus. Beim Öl gilt: Weniger ist mehr. Starte mit ein paar Tropfen, Partie für Partie, bis du merkst, wie viel dein Haar braucht.</p>"
           }
         },
         "q2": {
@@ -104,7 +104,7 @@
             "question": "Why a liquid peel instead of a scrub with grains?",
             "answer": "<p>A thin liquid gets through your hair to the scalp when you place it along your part lines with the dropper. No grains left in your lengths, nothing scratching your scalp.</p>",
             "question_de": "Warum ein flüssiges Peeling statt eines Peelings mit Körnchen?",
-            "answer_de": "<p>Eine dünne Flüssigkeit kommt durch das Haar bis an die Kopfhaut, wenn du sie mit der Pipette entlang deiner Scheitel aufträgst. Keine Körnchen, die in den Längen hängen bleiben oder auf der Kopfhaut kratzen.</p>"
+            "answer_de": "<p>Eine dünne Flüssigkeit kommt durch das Haar bis an die Kopfhaut, wenn du sie mit der Pipette Partie für Partie aufträgst. Keine Körnchen, die in den Längen hängen bleiben oder auf der Kopfhaut kratzen.</p>"
           }
         },
         "q8": {
@@ -156,7 +156,7 @@
           "type": "question",
           "settings": {
             "question": "Can I order the products separately?",
-            "answer": "<p>Yes. Open \"Buy the steps separately\" under the two routines in the order box. Single bottles ship for €4.90; both routines ship free.</p>",
+            "answer": "<p>Yes. Open \"Buy the steps separately\" under the two routines in the order box. Single bottles ship for 4,90 €; both routines ship free.</p>",
             "question_de": "Kann ich die Produkte einzeln bestellen?",
             "answer_de": "<p>Ja. Unter den beiden Routinen in der Bestellbox findest du „Die Schritte einzeln kaufen“. Einzelne Flaschen kosten 4,90 € Versand, beide Routinen liefern wir versandkostenfrei.</p>"
           }
@@ -174,9 +174,9 @@
           "type": "question",
           "settings": {
             "question": "How long does shipping take, and where do you deliver?",
-            "answer": "<p>About 5 to 7 working days. We deliver across the European Union.</p>",
+            "answer": "<p>About 5 to 7 working days, a little longer around public holidays. We deliver across the European Union.</p>",
             "question_de": "Wie lange dauert der Versand, und wohin liefert ihr?",
-            "answer_de": "<p>Etwa 5 bis 7 Werktage. Wir liefern innerhalb der Europäischen Union.</p>"
+            "answer_de": "<p>Etwa 5 bis 7 Werktage, rund um Feiertage etwas länger. Wir liefern innerhalb der Europäischen Union.</p>"
           }
         }
       },

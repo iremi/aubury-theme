@@ -152,7 +152,7 @@
           "type": "question",
           "settings": {
             "question": "Can I order the products separately?",
-            "answer": "<p>Yes. Open \"Buy the steps separately\" under the two routines in the order box. Single bottles ship for €4.90; both routines ship free.</p>",
+            "answer": "<p>Yes. Open \"Buy the steps separately\" under the two routines in the order box. Single bottles ship for 4,90 €; both routines ship free.</p>",
             "question_de": "Kann ich die Produkte einzeln bestellen?",
             "answer_de": "<p>Ja. Unter den beiden Routinen in der Bestellbox findest du „Die Schritte einzeln kaufen“. Einzelne Flaschen kosten 4,90 € Versand, beide Routinen liefern wir versandkostenfrei.</p>"
           }
