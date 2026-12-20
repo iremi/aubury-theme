@@ -3,7 +3,8 @@
     <div class="aub-stack">
       <h2 class="aub-h2">{{ 'aub.promise.u01_html' | t }}</h2>
       <p class="aub-lede">{{ 'aub.promise.u02_html' | t }}</p>
-      <p class="aub-small">{{ 'aub.promise.u03_html' | t }} <a href="mailto:{{ section.settings.email }}">{{ section.settings.email }}</a> {{ 'aub.promise.u04_html' | t }}</p>
+      {%- assign promise_note = 'aub.promise.u03_html' | t -%}
+      {%- if promise_note != blank -%}<p class="aub-small">{{ promise_note }} <a href="mailto:{{ section.settings.email }}">{{ section.settings.email }}</a> {{ 'aub.promise.u04_html' | t }}</p>{%- endif -%}
     </div>
     <ol class="aub-promise__steps">
       <li>

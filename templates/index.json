@@ -164,10 +164,10 @@
         "q14": {
           "type": "question",
           "settings": {
-            "question": "How does the 8-Week Scalp Promise work?",
-            "answer": "<p>Use the routine for 8 weeks as recommended and take a photo of your part on day 1 and after 8 weeks, in the same light. If you're not happy, send us both photos with your order number and we refund the price of your first routine.</p>",
-            "question_de": "Wie funktioniert das 8-Wochen-Kopfhaut-Versprechen?",
-            "answer_de": "<p>Wende die Routine 8 Wochen lang wie empfohlen an und fotografiere deinen Scheitel am ersten Tag und nach 8 Wochen, im gleichen Licht. Wenn du nicht zufrieden bist, schick uns beide Fotos mit deiner Bestellnummer, und wir erstatten dir den Preis deiner ersten Routine.</p>"
+            "question": "How do I know if it's working for me?",
+            "answer": "<p>Take a photo of your part on day 1 and another after 8 weeks, in the same light and from the same angle, and compare them. Scalp care takes weeks, so judge it at 8 weeks rather than after a few days. Results vary from person to person.</p>",
+            "question_de": "Woran merke ich, ob es bei mir wirkt?",
+            "answer_de": "<p>Fotografiere deinen Scheitel am ersten Tag und nach 8 Wochen, im gleichen Licht und aus dem gleichen Winkel, und vergleiche beide Fotos. Kopfhautpflege braucht Wochen, also urteile nach 8 Wochen und nicht nach ein paar Tagen. Die Ergebnisse sind von Person zu Person verschieden.</p>"
           }
         },
         "q15": {
@@ -206,7 +206,7 @@
       "type": "aubury-reviews",
       "settings": {
         "show": true,
-        "show_test": false,
+        "show_test": true,
         "heading": "What customers say",
         "heading_de": "Das sagen unsere Kundinnen"
       },

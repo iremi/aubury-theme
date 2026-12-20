@@ -68,7 +68,7 @@
       "u04_html": "Aubury",
       "u05_html": "Hilfe",
       "u06_html": "So funktioniert die Routine",
-      "u07_html": "8-Wochen-Kopfhaut-Versprechen",
+      "u07_html": "Dein 8-Wochen-Check",
       "u08_html": "Fragen",
       "u09_html": "Rechtliches"
     },
@@ -186,13 +186,13 @@
       "u09_html": "Ergebnisse können individuell variieren. Kosmetisches Mittel."
     },
     "promise": {
-      "u01_html": "Das 8-Wochen-Kopfhaut-Versprechen",
-      "u02_html": "Kopfhautpflege braucht Wochen, deshalb sollst du nicht raten müssen, ob sie zu dir passt.<br class=\"aub-br\"> Wende die Routine 8 Wochen lang wie empfohlen an. Wenn du nicht zufrieden bist, erstatten wir dir den Preis deiner ersten Routine.",
-      "u03_html": "Gilt einmal pro Kundin bzw. Kunde für die erste Routine. Schreib uns dafür an",
-      "u04_html": "mit deiner Bestellnummer und deinen zwei Fotos.",
+      "u01_html": "Dein 8-Wochen-Check",
+      "u02_html": "Kopfhautpflege braucht Wochen, also urteile nicht nach ein paar Tagen.<br class=\"aub-br\"> Wende die Routine 8 Wochen lang wie empfohlen an und sieh dann selbst.",
+      "u03_html": "",
+      "u04_html": "",
       "u05_html": "<strong>8 Wochen dranbleiben</strong>Serum einmal pro Woche, Öl 2- bis 3-mal pro Woche.",
       "u06_html": "<strong>Zwei Fotos vom Scheitel</strong>Am ersten Tag und nach 8 Wochen, im gleichen Licht.",
-      "u07_html": "<strong>Nicht zufrieden? Geld zurück</strong>Schick uns beide Fotos, und wir erstatten dir deine erste Routine."
+      "u07_html": "<strong>Vergleiche beide Fotos</strong>Gleiches Licht, gleicher Winkel. So siehst du am ehrlichsten, was sich verändert hat."
     },
     "reframe": {
       "u01_html": "Die meiste Haarpflege hört bei den Längen auf",
