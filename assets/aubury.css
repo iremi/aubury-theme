@@ -290,6 +290,10 @@
   object-fit: contain;
 }
 
+.aub-gallery__slide--contain {
+  background: var(--aub-paper);
+}
+
 .aub-gallery__thumbs {
   display: grid;
   grid-template-columns: repeat(6, 1fr);

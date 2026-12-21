@@ -56,8 +56,8 @@
       <div class="aub-gallery__track" data-aub-track>
         <figure class="aub-gallery__slide">
           <img
-            src="{{ 'aubury-duo.jpg' | asset_img_url: '1200x' }}"
-            srcset="{{ 'aubury-duo.jpg' | asset_img_url: '600x' }} 600w, {{ 'aubury-duo.jpg' | asset_img_url: '1200x' }} 1200w, {{ 'aubury-duo.jpg' | asset_img_url: '1600x' }} 1600w"
+            src="{{ 'aubury-duo-cream.jpg' | asset_img_url: '1200x' }}"
+            srcset="{{ 'aubury-duo-cream.jpg' | asset_img_url: '600x' }} 600w, {{ 'aubury-duo-cream.jpg' | asset_img_url: '1200x' }} 1200w, {{ 'aubury-duo-cream.jpg' | asset_img_url: '1600x' }} 1600w"
             sizes="(min-width: 60rem) 50vw, 100vw"
             width="1600"
             height="2000"
@@ -66,7 +66,7 @@
           >
         </figure>
         <figure class="aub-gallery__slide aub-gallery__slide--contain">
-          <img src="{{ 'aubury-duo-boxes.jpg' | asset_img_url: '1400x' }}" width="2000" height="1333" loading="lazy" alt="{{ 'aub.hero.u02_html' | t }}">
+          <img src="{{ 'aubury-duo-boxes-cream.jpg' | asset_img_url: '1400x' }}" width="2000" height="1333" loading="lazy" alt="{{ 'aub.hero.u02_html' | t }}">
         </figure>
         <figure class="aub-gallery__slide">
           <img src="{{ 'aubury-texture-serum.jpg' | asset_img_url: '1200x' }}" width="1400" height="1856" loading="lazy" alt="{{ 'aub.hero.u03_html' | t }}">
@@ -82,7 +82,7 @@
         </figure>
       </div>
       <div class="aub-gallery__thumbs">
-        {%- assign thumbs = 'aubury-duo.jpg,aubury-duo-boxes.jpg,aubury-texture-serum.jpg,aubury-texture-oil.jpg,aubury-application.jpg,aubury-rosemary.jpg' | split: ',' -%}
+        {%- assign thumbs = 'aubury-duo-cream.jpg,aubury-duo-boxes-cream.jpg,aubury-texture-serum.jpg,aubury-texture-oil.jpg,aubury-application.jpg,aubury-rosemary.jpg' | split: ',' -%}
         {%- for thumb in thumbs -%}
           <button type="button" class="aub-gallery__thumb" data-aub-thumb aria-label="Show image {{ forloop.index }}" aria-current="{% if forloop.first %}true{% else %}false{% endif %}">
             <img src="{{ thumb | asset_img_url: '200x200', crop: 'center' }}" width="200" height="200" loading="lazy" alt="">
