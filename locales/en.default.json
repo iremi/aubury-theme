@@ -109,10 +109,10 @@
       "u04_html": "Golden drops of the scalp oil",
       "u05_html": "A dropper applying serum to the scalp",
       "u06_html": "Fresh rosemary sprigs",
-      "u07_html": "For women with fine, flat hair: a two-step scalp routine",
+      "u07_html": "Fuller-looking hair starts at the scalp",
       "u08_html": "New",
       "u09_html": "The Scalp Routine",
-      "u10_html": "A fragrance-free liquid scalp peel you rinse out after a few minutes, and an organic scalp oil with rosemary and peppermint you wash out afterwards. For fuller, stronger-looking hair.",
+      "u10_html": "Two steps for fine, flat hair: a liquid scalp peel and an organic scalp oil with rosemary and peppermint.",
       "u11_html": "No greasy roots: both steps are washed out",
       "u12_html": "Removes buildup and relieves scalp dryness. A liquid, not a gritty scrub",
       "u13_html": "Nourishes scalp and hair and helps reduce breakage",
@@ -277,7 +277,11 @@
       "name_duo": "The Scalp Routine",
       "name_double": "The 16-Week Routine",
       "name_serum": "Scalp Exfoliating Serum",
-      "name_oil": "Scalp Oil"
+      "name_oil": "Scalp Oil",
+      "withdraw": "Withdraw from contract",
+      "guarantee": "Legal guarantee",
+      "close": "Close",
+      "guarantee_alt": "EU notice on the legal guarantee: at least two years of legal guarantee of conformity for goods sold in the European Union. Sellers are liable for defects that existed at delivery and must offer free repair or replacement, or in certain cases a price reduction or refund. More: europa.eu/youreurope/guarantees"
     }
   },
   "accessibility": {

@@ -1,3 +1,9 @@
+{%- liquid
+  assign notice_img = 'eu-legal-guarantee-en.png'
+  if request.locale.iso_code == 'de'
+    assign notice_img = 'eu-legal-guarantee-de.png'
+  endif
+-%}
 <div class="aub-footer">
   <div class="aub-footer__grid">
     <div>
@@ -25,7 +31,19 @@
       </div>
     {%- endif -%}
   </div>
+  <div class="aub-footer__legal">
+    <a class="aub-footer__withdraw" href="{{ routes.root_url | append: '/pages/withdrawal' | replace: '//', '/' }}">{{ 'aub.x.withdraw' | t }}</a>
+    <a class="aub-footer__notice" href="{{ notice_img | asset_url }}" data-aub-notice-open>
+      <img src="{{ notice_img | asset_img_url: '200x' }}" width="48" height="68" loading="lazy" alt="">
+      <span>{{ 'aub.x.guarantee' | t }}</span>
+    </a>
+  </div>
 </div>
+
+<dialog class="aub-notice" data-aub-notice aria-label="{{ 'aub.x.guarantee' | t }}">
+  <button type="button" class="aub-notice__close" data-aub-notice-close aria-label="{{ 'aub.x.close' | t }}">&times;</button>
+  <img src="{{ notice_img | asset_url }}" width="1654" height="2339" loading="lazy" alt="{{ 'aub.x.guarantee_alt' | t }}">
+</dialog>
 
 {% schema %}
 {

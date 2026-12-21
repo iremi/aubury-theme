@@ -100,10 +100,10 @@
       "u04_html": "Goldene Tropfen des Kopfhautöls",
       "u05_html": "Eine Pipette trägt Serum auf die Kopfhaut auf",
       "u06_html": "Frische Rosmarinzweige",
-      "u07_html": "Für Frauen mit feinem Haar ohne Volumen: eine Kopfhaut-Routine in zwei Schritten",
+      "u07_html": "Voller wirkendes Haar beginnt an der Kopfhaut",
       "u08_html": "Neu",
       "u09_html": "The Scalp Routine",
-      "u10_html": "Ein parfumfreies, flüssiges Kopfhaut-Peeling, das du nach wenigen Minuten ausspülst, und ein Bio-Kopfhautöl mit Rosmarin und Pfefferminze, das du danach auswäschst. Für voller und kräftiger wirkendes Haar.",
+      "u10_html": "Zwei Schritte für feines, plattes Haar: ein flüssiges Kopfhaut-Peeling und ein Bio-Kopfhautöl mit Rosmarin und Pfefferminze.",
       "u11_html": "Kein fettiger Ansatz: Beide Schritte werden ausgewaschen",
       "u12_html": "Entfernt Rückstände und lindert trockene Kopfhaut. Flüssig, ohne Körnchen",
       "u13_html": "Pflegt Kopfhaut und Haar und hilft, Haarbruch zu reduzieren",
@@ -268,7 +268,11 @@
       "name_duo": "The Scalp Routine",
       "name_double": "Die 16-Wochen-Routine",
       "name_serum": "Scalp Exfoliating Serum",
-      "name_oil": "Scalp Oil"
+      "name_oil": "Scalp Oil",
+      "withdraw": "Vertrag widerrufen",
+      "guarantee": "Gesetzliche Gewährleistung",
+      "close": "Schließen",
+      "guarantee_alt": "EU-Hinweis zur gesetzlichen Gewährleistung: mindestens zwei Jahre gesetzliche Gewährleistung der Vertragsmäßigkeit für Waren, die in der Europäischen Union verkauft werden. Verkäufer haften für Vertragswidrigkeiten, die bei Lieferung bestanden, und müssen kostenlose Nachbesserung oder Ersatzlieferung anbieten, in bestimmten Fällen Preisminderung oder Erstattung. Mehr: europa.eu/youreurope/garantien"
     }
   },
   "blocks": {

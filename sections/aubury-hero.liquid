@@ -45,6 +45,11 @@
     assign double_saving = duo.price | times: 2 | minus: double.price
   endif
 
+  assign notice_img = 'eu-legal-guarantee-en.png'
+  if request.locale.iso_code == 'de'
+    assign notice_img = 'eu-legal-guarantee-de.png'
+  endif
+
   assign free_shipping_text = 'aub.x.free_shipping' | t
   assign single_shipping_money = single_shipping | money
   assign single_shipping_text = 'aub.x.plus_shipping' | t: amount: single_shipping_money
@@ -92,12 +97,12 @@
     </div>
 
     <div class="aub-buy">
+      <h1 class="aub-h1 aub-h1--benefit">{{ 'aub.hero.u07_html' | t }}</h1>
+
       <div class="aub-buy__top">
-        <p class="aub-kicker">{{ 'aub.hero.u07_html' | t }}</p>
+        <p class="aub-product">{{ 'aub.hero.u09_html' | t }}</p>
         <span class="aub-new">{{ 'aub.hero.u08_html' | t }}</span>
       </div>
-
-      <h1 class="aub-h1">{{ 'aub.hero.u09_html' | t }}</h1>
 
       <a class="aub-rating" href="#reviews" data-aub-rating hidden></a>
 
@@ -107,7 +112,6 @@
         <li>{{ 'aub.hero.u11_html' | t }}</li>
         <li>{{ 'aub.hero.u12_html' | t }}</li>
         <li>{{ 'aub.hero.u13_html' | t }}</li>
-        <li>{{ 'aub.hero.u14_html' | t }}</li>
       </ul>
 
       <form
@@ -258,7 +262,7 @@
         <li>
           <span data-aub-ship>{% if selected == 'serum' or selected == 'oil' %}{{ single_shipping_text }}{% else %}{{ free_shipping_text }}{% endif %}</span>{{ 'aub.hero.u43_html' | t }}
         </li>
-        <li>{{ 'aub.hero.u44_html' | t }}</li>
+        <li>{{ 'aub.hero.u44_html' | t }} <a href="{{ notice_img | asset_url }}" data-aub-notice-open>{{ 'aub.x.guarantee' | t }}</a></li>
       </ul>
 
       {%- if shop.enabled_payment_types.size > 0 -%}
@@ -272,7 +276,7 @@
   </div>
 </div>
 
-<div class="aub-sticky" data-aub-sticky data-visible="false">
+<div class="aub-sticky" data-aub-sticky data-visible="true">
   <div class="aub-sticky__text">
     <span class="aub-sticky__name" data-aub-name>{{ 'aub.hero.u48_html' | t }}</span>
     <span data-aub-ship>{{ free_shipping_text }}</span>

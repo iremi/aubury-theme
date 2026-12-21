@@ -14,7 +14,72 @@
     initBuy();
     initRating();
     initReviewList();
+    initNotice();
+    initWithdrawal();
   });
+
+  /* ---- EU legal guarantee notice: full notice on the first click ---- */
+  function initNotice() {
+    var dialog = document.querySelector('[data-aub-notice]');
+    if (!dialog || !dialog.showModal) return;
+    Array.prototype.forEach.call(document.querySelectorAll('[data-aub-notice-open]'), function (link) {
+      link.addEventListener('click', function (event) { event.preventDefault(); dialog.showModal(); });
+    });
+    dialog.addEventListener('click', function (event) {
+      if (event.target === dialog || event.target.closest('[data-aub-notice-close]')) dialog.close();
+    });
+  }
+
+  /* ---- Withdrawal form: details, then review and confirm ---- */
+  function initWithdrawal() {
+    var KEY = 'aub-withdrawal';
+    var done = document.querySelector('[data-aub-wd-done]');
+    if (done) {
+      try {
+        var saved = sessionStorage.getItem(KEY);
+        var copy = done.querySelector('[data-aub-wd-copy]');
+        if (saved && copy) { copy.textContent = saved; copy.hidden = false; }
+        sessionStorage.removeItem(KEY);
+      } catch (e) {}
+      done.focus();
+      return;
+    }
+    var form = document.querySelector('[data-aub-withdrawal]');
+    if (!form) return;
+    var one = form.querySelector('[data-aub-wd-step="1"]');
+    var two = form.querySelector('[data-aub-wd-step="2"]');
+    var next = form.querySelector('[data-aub-wd-next]');
+    var back = form.querySelector('[data-aub-wd-back]');
+    var summary = form.querySelector('[data-aub-wd-summary]');
+    var fields = Array.prototype.slice.call(form.querySelectorAll('[data-aub-wd-field]'));
+    var lines = [];
+    next.hidden = false; back.hidden = false; two.hidden = true;
+
+    function review() {
+      if (!fields.every(function (f) { return f.reportValidity(); })) return;
+      summary.textContent = ''; lines = [];
+      fields.forEach(function (f) {
+        var label = f.getAttribute('data-label');
+        var value = f.value.trim() || f.getAttribute('data-empty') || '';
+        var dt = document.createElement('dt'); dt.textContent = label;
+        var dd = document.createElement('dd'); dd.textContent = value;
+        summary.appendChild(dt); summary.appendChild(dd);
+        lines.push(label + ': ' + value);
+      });
+      one.hidden = true; two.hidden = false;
+      two.querySelector('[data-aub-wd-title]').focus();
+    }
+    next.addEventListener('click', review);
+    back.addEventListener('click', function () { two.hidden = true; one.hidden = false; fields[0].focus(); });
+    form.addEventListener('submit', function (event) {
+      if (two.hidden) { event.preventDefault(); review(); return; }
+      var body = form.querySelector('[name="contact[body]"]');
+      if (!body.value.trim()) body.value = body.getAttribute('data-empty');
+      var now = new Date().toLocaleString(document.documentElement.lang || 'de', { dateStyle: 'long', timeStyle: 'medium' });
+      form.querySelector('[data-aub-wd-time]').value = now;
+      try { sessionStorage.setItem(KEY, lines.concat(now).join('\n')); } catch (e) {}
+    });
+  }
 
   /* ---- Star line under the title, copied from the reviews section ---- */
   function initRating() {
@@ -116,10 +181,13 @@
     sync();
 
     if (sticky && button && 'IntersectionObserver' in window) {
+      /* Phones: pinned from the start, hidden only while the main button is on screen.
+         Desktop: shown once the main button has scrolled away. */
+      var phone = window.matchMedia('(max-width: 59.99rem)');
       new IntersectionObserver(function (entries) {
-        var entry = entries[0];
-        var passed = !entry.isIntersecting && entry.boundingClientRect.top < 0;
-        sticky.setAttribute('data-visible', passed ? 'true' : 'false');
+        var entry = entries[entries.length - 1];
+        var show = !entry.isIntersecting && (phone.matches || entry.boundingClientRect.top < 0);
+        sticky.setAttribute('data-visible', show ? 'true' : 'false');
       }).observe(button);
 
       var stickyButton = sticky.querySelector('[data-aub-sticky-submit]');

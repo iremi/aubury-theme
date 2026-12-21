@@ -117,6 +117,18 @@
   line-height: 1.15;
 }
 
+.aub-h1--benefit {
+  font-size: clamp(2.15rem, 8.2vw, 3.4rem);
+  line-height: 1.04;
+  text-wrap: balance;
+}
+
+.aub-product {
+  font-family: var(--aub-serif);
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
 .aub-lede {
   font-size: 1.125rem;
   max-width: 38rem;
@@ -575,6 +587,69 @@
   .aub-gallery {
     position: sticky;
     top: 1.5rem;
+  }
+}
+
+/* Phones: shorter photo and swipe dots, so headline and price sit on the first screen */
+@media (max-width: 59.99rem) {
+  .aub-hero {
+    padding-block-start: 0.75rem;
+  }
+
+  .aub-hero__grid {
+    gap: 1.1rem;
+  }
+
+  .aub-gallery__slide {
+    aspect-ratio: auto;
+    height: min(46svh, 100vw);
+  }
+
+  .aub-gallery__thumbs {
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    margin-top: 0.25rem;
+  }
+
+  .aub-gallery__thumb {
+    display: grid;
+    place-items: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    aspect-ratio: auto;
+    border: 0;
+    background: none;
+  }
+
+  .aub-gallery__thumb img {
+    display: none;
+  }
+
+  .aub-gallery__thumb::before {
+    content: '';
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: var(--aub-green);
+    opacity: 0.25;
+  }
+
+  .aub-gallery__thumb[aria-current='true']::before {
+    opacity: 1;
+  }
+
+  .aub-buy > * + * {
+    margin-top: 0.8rem;
+  }
+
+  .aub-sticky {
+    padding-inline: 1rem;
+    box-shadow: 0 -6px 20px rgb(31 59 47 / 0.1);
+  }
+
+  .aub-sticky__text {
+    font-size: 0.875rem;
   }
 }
 
@@ -1354,6 +1429,145 @@
     gap: 4rem;
     padding-inline: 2.5rem;
   }
+}
+
+
+.aub-footer__legal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  max-width: 72rem;
+  margin: 2rem auto 0;
+  padding: 1.5rem 1.25rem 0;
+}
+
+.aub-footer .aub-footer__withdraw {
+  padding: 0.7rem 1.3rem;
+  border: 1px solid var(--aub-cream);
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.aub-footer .aub-footer__withdraw:hover {
+  background: var(--aub-cream);
+  color: var(--aub-green-deep);
+}
+
+.aub-footer__notice {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+@media (min-width: 60rem) {
+  .aub-footer__legal {
+    padding-inline: 2.5rem;
+  }
+}
+
+.aub-notice {
+  width: min(94vw, 44rem);
+  max-height: 94vh;
+  padding: 0;
+  border: 0;
+  background: #fff;
+}
+
+.aub-notice::backdrop {
+  background: rgb(22 43 34 / 0.6);
+}
+
+.aub-notice img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.aub-notice__close {
+  position: sticky;
+  top: 0.5rem;
+  float: right;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin: 0.5rem 0.5rem -3.25rem 0;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #000;
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* ---------- Withdrawal form ---------- */
+
+.aub-wd__form {
+  margin-top: 1.25rem;
+}
+
+.aub-field {
+  display: block;
+  margin-top: 1.1rem;
+}
+
+.aub-field span {
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.aub-field input {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid rgb(31 59 47 / 0.45);
+  border-radius: 4px;
+  background: var(--aub-card);
+  color: var(--aub-green);
+  font: inherit;
+}
+
+.aub-wd .aub-btn {
+  margin-top: 1.5rem;
+}
+
+.aub-wd__review dl {
+  margin: 1rem 0 0;
+}
+
+.aub-wd__review dt {
+  color: var(--aub-ink-soft);
+  font-size: 0.875rem;
+}
+
+.aub-wd__review dd {
+  margin: 0 0 0.6rem;
+}
+
+.aub-wd__back {
+  display: block;
+  min-height: 2.75rem;
+  margin: 0.6rem auto 0;
+  border: 0;
+  background: none;
+  color: var(--aub-green);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.aub-wd__copy {
+  padding: 1rem;
+  border: 1px solid var(--aub-line);
+  background: var(--aub-card);
+  font-family: var(--aub-sans);
+  white-space: pre-wrap;
+}
+
+.aub-wd [hidden] {
+  display: none;
 }
 
 /* ---------- Reviews ---------- */

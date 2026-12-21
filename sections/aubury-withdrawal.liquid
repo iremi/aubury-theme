@@ -1,0 +1,57 @@
+{%- comment -%}
+  Electronic withdrawal function (Directive (EU) 2023/2673, § 356a BGB).
+  Two steps: 1) details, 2) review + "Confirm withdrawal". Sent through Shopify's
+  contact form to the store email; the customer then gets a confirmation by email.
+{%- endcomment -%}
+{%- assign de = false -%}
+{%- if request.locale.iso_code == 'de' -%}{%- assign de = true -%}{%- endif -%}
+
+<section class="aub aub-band">
+  <div class="aub-wrap aub-wrap--narrow aub-wd">
+    <h1 class="aub-h2">{% if de %}Vertrag widerrufen{% else %}Withdraw from contract{% endif %}</h1>
+
+    {%- form 'contact', id: 'AubWithdrawal', class: 'aub-wd__form', data-aub-withdrawal: '' -%}
+      {%- if form.posted_successfully? -%}
+        <div class="aub-wd__done" role="status" tabindex="-1" data-aub-wd-done>
+          <h2 class="aub-h3">{% if de %}Dein Widerruf ist eingegangen.{% else %}We've received your withdrawal.{% endif %}</h2>
+          <p>{% if de %}Du bekommst unverzüglich eine Eingangsbestätigung per E-Mail, mit dem Inhalt deines Widerrufs sowie Datum und Uhrzeit des Eingangs.{% else %}You'll receive a confirmation by email without delay, with the content of your withdrawal and the date and time we received it.{% endif %}</p>
+          <pre class="aub-wd__copy" data-aub-wd-copy hidden></pre>
+          <p class="aub-small">{% if de %}Fragen? Schreib uns an{% else %}Questions? Write to us at{% endif %} <a href="mailto:info@aubury.eu">info@aubury.eu</a>.</p>
+        </div>
+      {%- else -%}
+        <p class="aub-lede">{% if de %}Hier kannst du deine Bestellung innerhalb der Widerrufsfrist online widerrufen. Einen Grund musst du nicht angeben.{% else %}Withdraw from your order online here, within the withdrawal period. You don't need to give a reason.{% endif %}</p>
+
+        {%- if form.errors -%}
+          <p class="aub-error" role="alert">{% if de %}Das hat leider nicht geklappt. Prüfe bitte deine E-Mail-Adresse oder schreib uns an info@aubury.eu.{% else %}That didn't go through. Please check your email address, or write to us at info@aubury.eu.{% endif %}</p>
+        {%- endif -%}
+
+        <input type="hidden" name="contact[Type]" value="WIDERRUF / WITHDRAWAL">
+        <input type="hidden" name="contact[Submitted at]" value="" data-aub-wd-time>
+
+        <div data-aub-wd-step="1">
+          <label class="aub-field"><span>{% if de %}Name{% else %}Name{% endif %}</span>
+            <input type="text" name="contact[name]" autocomplete="name" required value="{{ form.name }}" data-aub-wd-field data-label="Name"></label>
+          <label class="aub-field"><span>{% if de %}Bestellnummer{% else %}Order number{% endif %}</span>
+            <input type="text" name="contact[Order number]" required placeholder="#1001" data-aub-wd-field data-label="{% if de %}Bestellnummer{% else %}Order number{% endif %}"></label>
+          <label class="aub-field"><span>{% if de %}E-Mail für die Eingangsbestätigung{% else %}Email for the confirmation{% endif %}</span>
+            <input type="email" name="contact[email]" autocomplete="email" required value="{{ form.email }}" data-aub-wd-field data-label="E-Mail"></label>
+          <label class="aub-field"><span>{% if de %}Nur einzelne Artikel widerrufen? (optional){% else %}Only withdrawing from some items? (optional){% endif %}</span>
+            <input type="text" name="contact[body]" placeholder="{% if de %}z. B. nur das Scalp Oil{% else %}e.g. only the Scalp Oil{% endif %}" data-aub-wd-field data-label="{% if de %}Artikel{% else %}Items{% endif %}" data-empty="{% if de %}ganze Bestellung{% else %}whole order{% endif %}"></label>
+          <button type="button" class="aub-btn" data-aub-wd-next hidden>{% if de %}Weiter{% else %}Continue{% endif %}</button>
+        </div>
+
+        <div data-aub-wd-step="2" class="aub-wd__review">
+          <h2 class="aub-h3" tabindex="-1" data-aub-wd-title>{% if de %}Bitte prüfen und bestätigen{% else %}Please check and confirm{% endif %}</h2>
+          <p>{% if de %}Hiermit widerrufe ich den Vertrag über den Kauf der folgenden Waren:{% else %}I hereby withdraw from my contract of sale for the following goods:{% endif %}</p>
+          <dl data-aub-wd-summary></dl>
+          <button type="submit" class="aub-btn">{% if de %}Widerruf bestätigen{% else %}Confirm withdrawal{% endif %}</button>
+          <button type="button" class="aub-wd__back" data-aub-wd-back hidden>{% if de %}Angaben ändern{% else %}Change details{% endif %}</button>
+        </div>
+      {%- endif -%}
+    {%- endform -%}
+  </div>
+</section>
+
+{% schema %}
+{ "name": "Aubury withdrawal form", "tag": "section", "settings": [], "presets": [{ "name": "Aubury withdrawal form" }] }
+{% endschema %}
