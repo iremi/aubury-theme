@@ -52,6 +52,7 @@
     var back = form.querySelector('[data-aub-wd-back]');
     var summary = form.querySelector('[data-aub-wd-summary]');
     var fields = Array.prototype.slice.call(form.querySelectorAll('[data-aub-wd-field]'));
+    var intro = form.querySelector('[data-aub-wd-intro]');
     var lines = [];
     next.hidden = false; back.hidden = false; two.hidden = true;
 
@@ -66,11 +67,11 @@
         summary.appendChild(dt); summary.appendChild(dd);
         lines.push(label + ': ' + value);
       });
-      one.hidden = true; two.hidden = false;
+      one.hidden = true; two.hidden = false; intro.hidden = true;
       two.querySelector('[data-aub-wd-title]').focus();
     }
     next.addEventListener('click', review);
-    back.addEventListener('click', function () { two.hidden = true; one.hidden = false; fields[0].focus(); });
+    back.addEventListener('click', function () { two.hidden = true; one.hidden = false; intro.hidden = false; fields[0].focus(); });
     form.addEventListener('submit', function (event) {
       if (two.hidden) { event.preventDefault(); review(); return; }
       var body = form.querySelector('[name="contact[body]"]');

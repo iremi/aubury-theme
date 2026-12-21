@@ -19,7 +19,7 @@
           <p class="aub-small">{% if de %}Fragen? Schreib uns an{% else %}Questions? Write to us at{% endif %} <a href="mailto:info@aubury.eu">info@aubury.eu</a>.</p>
         </div>
       {%- else -%}
-        <p class="aub-lede">{% if de %}Hier kannst du deine Bestellung innerhalb der Widerrufsfrist online widerrufen. Einen Grund musst du nicht angeben.{% else %}Withdraw from your order online here, within the withdrawal period. You don't need to give a reason.{% endif %}</p>
+        <p class="aub-lede" data-aub-wd-intro>{% if de %}Hier kannst du deine Bestellung innerhalb der Widerrufsfrist online widerrufen. Einen Grund musst du nicht angeben.{% else %}Withdraw from your order online here, within the withdrawal period. You don't need to give a reason.{% endif %}</p>
 
         {%- if form.errors -%}
           <p class="aub-error" role="alert">{% if de %}Das hat leider nicht geklappt. Prüfe bitte deine E-Mail-Adresse oder schreib uns an info@aubury.eu.{% else %}That didn't go through. Please check your email address, or write to us at info@aubury.eu.{% endif %}</p>

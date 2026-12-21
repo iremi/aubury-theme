@@ -1462,6 +1462,12 @@
   gap: 0.7rem;
 }
 
+.aub-footer .aub-footer__notice img {
+  flex: none;
+  width: 3rem;
+  height: auto;
+}
+
 @media (min-width: 60rem) {
   .aub-footer__legal {
     padding-inline: 2.5rem;
@@ -1486,18 +1492,21 @@
   height: auto;
 }
 
-.aub-notice__close {
+.aub-notice__bar {
   position: sticky;
-  top: 0.5rem;
-  float: right;
+  top: 0;
+  display: flex;
+  justify-content: flex-end;
+  background: #fff;
+}
+
+.aub-notice__close {
   width: 2.75rem;
   height: 2.75rem;
-  margin: 0.5rem 0.5rem -3.25rem 0;
   border: 0;
-  border-radius: 50%;
-  background: #fff;
+  background: none;
   color: #000;
-  font-size: 1.6rem;
+  font-size: 1.7rem;
   line-height: 1;
   cursor: pointer;
 }
@@ -1531,6 +1540,15 @@
 
 .aub-wd .aub-btn {
   margin-top: 1.5rem;
+}
+
+.aub-wd__review {
+  margin-top: 1.25rem;
+}
+
+.aub-wd__review > p,
+.aub-wd__done > * + * {
+  margin-top: 0.8rem;
 }
 
 .aub-wd__review dl {
